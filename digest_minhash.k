@@ -1,7 +1,7 @@
 namespace digest_minhash;
 
 import std;
-import .internal.core;
+import .internal.digest_minhash_core;
 
 struct MinHashSig {
     mins:       u64[16] = [0xffffffffffffffff; 16],
@@ -18,7 +18,7 @@ fn add_element(sig: MinHashSig&, elem: const u8[:]) {
         return;
     }
     for i in 16 {
-        let h = core::perm_hash(elem, i);
+        let h = digest_minhash_core::perm_hash(elem, i);
         if h < sig.mins[i] {
             sig.mins[i] = h;
         }
