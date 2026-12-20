@@ -1,6 +1,6 @@
 # k-digest-minhash
 
-K0320 · 集合相似签名 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0320 · 集合相似签名 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 16 置换 MinHash 集合相似签名生成器与 Jaccard 相似度估计器（输出 0..1000 千分比），拒绝空签名或维度不匹配。
 
@@ -11,7 +11,7 @@ K0320 · 集合相似签名 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import digest_minhash;`：
 
 ```sh
-k add kense-labs/k-digest-minhash --version "^0.1.0"
+k add kense-labs/k-digest-minhash --version "^0.1.1"
 k lock
 k audit
 ```
