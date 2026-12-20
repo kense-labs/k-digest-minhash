@@ -12,7 +12,7 @@ let SEEDS: u64[16] = [
 fn perm_hash(elem: const u8[:], k: i64) -> u64 {
     var h = SEEDS[k];
     for i in elem.len {
-        h ^= elem[i] as u64;
+        h ^= elem[i];
         h *= 1099511628211;
     }
     h ^= h >> 30;

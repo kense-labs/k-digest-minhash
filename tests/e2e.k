@@ -15,5 +15,9 @@ fn main() {
     var empty = digest_minhash::MinHashSig { .. };
     let rc_e = digest_minhash::estimate_similarity(a, empty, sim);
     assert(rc_e == 1 && sim == 0 && digest_minhash::minhash_diagnostic(rc_e) == "empty_signature");
+
+    // Empty element ignored without changing count
+    digest_minhash::add_element(a, "");
+    assert(a.elem_count == 2);
     print("E2E OK");
 }
