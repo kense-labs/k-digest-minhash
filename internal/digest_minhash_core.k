@@ -9,7 +9,7 @@ let SEEDS: u64[16] = [
     0x9fb21c651e98df25, 0xd1b54a32d192ed03, 0x94d049bb133111f3, 0x369dea0f31a53f85,
 ];
 
-fn perm_hash(elem: const u8[:], k: i64) -> u64 {
+inline fn perm_hash(elem: const u8[:], k: i64) -> u64 {
     var h = SEEDS[k];
     for i in elem.len {
         h ^= elem[i];
